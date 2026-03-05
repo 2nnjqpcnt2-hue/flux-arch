@@ -1,0 +1,38 @@
+# FLuX-Arch: Additional packages for EndeavourOS Calamares install
+# Place this file at ~/user_pkglist.txt BEFORE running the installer.
+# Calamares will install these from official repos during the install phase.
+# NO AUR packages — Calamares only supports official repos.
+#
+# NOTE: protonvpn-cli, protonvpn-gui, portmaster-stub-bin, and ollama
+# are AUR-only and must be installed AFTER first boot via yay/paru.
+
+# Module 04: nftables deny-all firewall
+nftables
+
+# Module 06: Proton VPN + WireGuard support
+wireguard-tools
+
+# Module 07: AppArmor mandatory access control
+apparmor
+
+# Module 08: NVIDIA proprietary drivers (DKMS for kernel compat)
+nvidia-dkms
+nvidia-utils
+nvidia-settings
+lib32-nvidia-utils
+opencl-nvidia
+
+# Module 09: Python / AI sandbox
+python
+python-pip
+
+# Module 10: Audit + process accounting
+audit
+acct
+
+# Module 11: PAM password quality
+cracklib
+
+# Baseline utilities used across modules
+base-devel
+linux-headers
